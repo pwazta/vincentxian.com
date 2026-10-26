@@ -37,6 +37,7 @@ export function SoftwareContent() {
       title: "Whisker Isles",
       description:
         "A task-oriented life simulator where you play as a cat on a tropical island, completing tasks by farming, fishing, and foraging to gather resources for your family cafe's grand opening. Features a dynamic economy with markets and quest systems, progressively challenging daily objectives, and NPC animals you can befriend through dialogue.",
+      attribution: "All 3D assets sourced under Fab license.",
       images: [
         {
           src: whiskerIslesFarmingImage,

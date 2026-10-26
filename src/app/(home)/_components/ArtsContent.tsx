@@ -25,6 +25,8 @@ export function ArtsContent() {
         "A 3D cinematic that drifts through a contemporary cityscape overtaken by nature and time, built to convey hyperfixation through a focus on the smaller details. I aim to construct the often incomplete sense of nostalgia and tranquillity, focusing on material details through camerawork and framing as the actual subject rather than forms of environmental storytelling.",
       details:
         "It treats hyperfixation not as an uncontrollable instinct but as something that can be intentionally directed, even within artificial spaces that hold no such feeling on their own. Built in Maya and UE5, Reverie represents a work I've wanted to create for a long time, and it is one I hope has been able to recreate this ethereal feeling of hyperfixation, and to let others experience this sensation from a similar perspective. Please contact me for the full cinematic! :)",
+      attribution:
+        "Vehicles, foliage and select tileable materials sourced under Fab/Quixel license; all other assets and textures self-authored.",
       images: [
         {
           src: reverie1Image,
@@ -46,6 +48,7 @@ export function ArtsContent() {
       title: "Steampunk Cityscape Environment",
       description:
         "A steampunk cityscape environment combining Victorian-era aesthetics with retro-futuristic steam-powered technology. The playable Unreal Engine map features a central winding street through a multi-story city with overhanging bridges and mechanical infrastructure, set at night with soft amber lighting guiding players toward a memorial plaza.",
+      attribution: "Foliage sourced under Fab license.",
       images: [
         {
           src: steampunkCityPlazaImage,
