@@ -22,9 +22,9 @@ export function ArtsContent() {
     {
       title: "Reverie - 3D Cinematic",
       description:
-        "A 3D cinematic that drifts through a contemporary cityscape overtaken by nature and time, built to convey hyperfixation through a focus on the smaller details. I aim to construct the often incomplete sense of nostalgia and tranquillity, focusing on material details through camerawork and framing as the actual subject rather than forms of environmental storytelling.",
+        "A 3D cinematic that drifts through a contemporary cityscape overtaken by nature and time, built to convey hyperfixation through a focus on the smaller details. Camerawork and framing make material detail itself the subject, constructing an often incomplete sense of nostalgia and tranquillity rather than relying on environmental storytelling.",
       details:
-        "It treats hyperfixation not as an uncontrollable instinct but as something that can be intentionally directed, even within artificial spaces that hold no such feeling on their own. Built in Maya and UE5, Reverie represents a work I've wanted to create for a long time, and it is one I hope has been able to recreate this ethereal feeling of hyperfixation, and to let others experience this sensation from a similar perspective. Please contact me for the full cinematic! :)",
+        "It treats hyperfixation not as an uncontrollable instinct but as something that can be intentionally directed, even within artificial spaces that hold no such feeling on their own. Built in Maya and UE5, Reverie is a piece I've wanted to make for a long time, and one I hope lets others feel that ethereal sensation from a similar perspective. Selected for exhibition at UNSW's The Annual 2026. Please contact me for the full cinematic! :)",
       attribution:
         "Vehicles, foliage and select tileable materials sourced under Fab/Quixel license; all other assets and textures self-authored.",
       images: [
@@ -47,7 +47,7 @@ export function ArtsContent() {
     {
       title: "Steampunk Cityscape Environment",
       description:
-        "A steampunk cityscape environment combining Victorian-era aesthetics with retro-futuristic steam-powered technology. The playable Unreal Engine map features a central winding street through a multi-story city with overhanging bridges and mechanical infrastructure, set at night with soft amber lighting guiding players toward a memorial plaza.",
+        "A steampunk cityscape environment combining Victorian-era aesthetics with retro-futuristic steam-powered technology. The playable Unity map features a central winding street through a multi-story city with overhanging bridges and mechanical infrastructure, set at night with soft amber lighting guiding players toward a memorial plaza.",
       attribution: "Foliage sourced under Fab license.",
       images: [
         {
@@ -66,13 +66,13 @@ export function ArtsContent() {
           alt: "Steampunk Cityscape Factory",
         },
       ],
-      technologies: ["Maya", "Substance Painter", "Unreal Engine"],
+      technologies: ["Maya", "Substance Painter", "Unity"],
       links: [],
     },
     {
       title: "Antique Library Environment",
       description:
-        "A fully custom-modeled 3D environment of an antique library room inspired by Gothic Revival and traditional European architecture. Set in a warm forest climate of 1800s Europe, the scene captures a quiet sunset with books and materials strewn across tables, emphasizing rich wooden textures and yellow-hued lighting to evoke peaceful, warm solitude.",
+        "A fully custom-modeled antique library room inspired by Gothic Revival and traditional European architecture. Set at a quiet 1800s-Europe sunset, books and materials lie strewn across tables, with rich wooden textures and yellow-hued lighting evoking warm, peaceful solitude.",
       images: [
         {
           src: library1Image,

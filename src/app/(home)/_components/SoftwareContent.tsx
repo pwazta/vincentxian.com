@@ -36,7 +36,7 @@ export function SoftwareContent() {
     {
       title: "Whisker Isles",
       description:
-        "A task-oriented life simulator where you play as a cat on a tropical island, completing tasks by farming, fishing, and foraging to gather resources for your family cafe's grand opening. Features a dynamic economy with markets and quest systems, progressively challenging daily objectives, and NPC animals you can befriend through dialogue.",
+        "A task-oriented life simulator where you play a cat on a tropical island, farming, fishing and foraging to supply your family cafe's grand opening. Features a market-driven economy, quest systems, progressively harder daily objectives, and NPC animals you can befriend through dialogue.",
       attribution: "All 3D assets sourced under Fab license.",
       images: [
         {
@@ -58,7 +58,7 @@ export function SoftwareContent() {
     {
       title: '"East of Loving" — Strategy Game',
       description:
-        "A comedy-driven topdown game built in Unity using C# featuring turn-based PVE combat, smart inventory and dynamic item / enemy logic. Features fully handmade 2D graphics, VFX and UI with bone animations modelled in Unity.",
+        "A comedy-driven topdown game built in Unity (C#) with turn-based PVE combat, smart inventory and dynamic item/enemy logic. All 2D graphics, VFX and UI are handmade, with bone animations rigged in Unity.",
       images: [
         {
           src: eolImage1,
@@ -75,7 +75,7 @@ export function SoftwareContent() {
     {
       title: "Endless Wave Survival Game",
       description:
-        "A proof of concept for an endless survival PVE game developed in C# Godot with extensive upgrade systems, economy and equipment progression. This ongoing passion project explores complex enemy AI with unique pathfinding and state-based behaviours including tracking, circling, patrolling and flock behaviour. Visuals and UI are hand-drawn and animated in Photoshop.",
+        "A proof-of-concept endless survival PVE game in C#/Godot with deep upgrade, economy and equipment progression. This ongoing passion project explores complex enemy AI - unique pathfinding and state-based behaviours including tracking, circling, patrolling and flocking. Visuals and UI are hand-drawn and animated in Photoshop.",
       images: [],
       technologies: ["C#", "Godot", "Photoshop"],
       links: [],
