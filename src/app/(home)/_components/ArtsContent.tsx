@@ -44,10 +44,12 @@ export function ArtsContent() {
         },
         {
           src: reverie4BreakdownImage,
+          caption: "Custom Asset Kit Breakdown",
           alt: "Reverie Asset Kit Breakdown",
         },
         {
           src: reverie5WireframeImage,
+          caption: "Maya Low-poly Wireframes",
           alt: "Reverie Maya Low-poly Wireframes",
         },
       ],
