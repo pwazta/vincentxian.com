@@ -9,6 +9,8 @@ import { ScrollArea } from "~/features/shared/components/ui/scroll-area";
 import reverie1Image from "~/assets/images/projects/reverie_1.webp";
 import reverie2Image from "~/assets/images/projects/reverie_2.webp";
 import reverie3Image from "~/assets/images/projects/reverie_3.webp";
+import reverie4BreakdownImage from "~/assets/images/projects/reverie_4_breakdown.webp";
+import reverie5WireframeImage from "~/assets/images/projects/reverie_5_wireframe.webp";
 import steampunkCityPlazaImage from "~/assets/images/projects/steampunk_city_plaza.webp";
 import steampunkCityStreetsImage from "~/assets/images/projects/steampunk_city_streets.webp";
 import steampunkCityFactoryImage from "~/assets/images/projects/steampunk_city_factory.webp";
@@ -39,6 +41,14 @@ export function ArtsContent() {
         {
           src: reverie3Image,
           alt: "Reverie 3D cinematic Scene 8",
+        },
+        {
+          src: reverie4BreakdownImage,
+          alt: "Reverie Asset Kit Breakdown",
+        },
+        {
+          src: reverie5WireframeImage,
+          alt: "Reverie Maya Low-poly Wireframes",
         },
       ],
       technologies: ["Maya", "Substance Painter", "Unreal Engine", "Premiere Pro"],
